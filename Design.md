@@ -73,22 +73,11 @@ All dimensions are in millimeters. The test section has an 80 × 80 clear openin
 7. Record the still-air reading, then take three readings at each grid point at one fan setting. Keep the probe orientation consistent and cover unused openings. Repeat the center reading at the end. Compare against a calibrated low-speed anemometer when available.
 8. Save the readings and plot the velocity map. Then secure a small model and use thread tufts to observe surface flow. For later lift tests, calibrate the balance with known masses and record fan-off and support-only readings.
 
-For explication on how to use a Load cell with Arduino: 
+
+## Design references
+
+Honeycomb proportions and screen pressure loss, printed pages 7–8:
+- https://sti-public.s3.us-gov-west-1.amazonaws.com/19890017495/19890017495.pdf?AWSAccessKeyId=AKIASEVSKC455OUWOA4Z&Expires=1797362602&Signature=Fcv0rlIF9oZkDkDv5LhnrCwns8k%3D
+
+For details on how to use a Load cell with Arduino: 
 - https://www.bing.com/videos/riverview/relatedvideo?q=how+to+use+a+load+cell+weight+sensor&mid=3F1F6DA564DD20D515613F1F6DA564DD20D51561&churl=https%3a%2f%2fwww.youtube.com%2fchannel%2fUCNLbDs7ym7qMybMJVCOgZmw&FORM=VIRE 
-
-## Supplier and design references
-
-US prices below were checked on December 15, 2026, before shipping and tax.
-
-| Item | Source |
-|---|---|
-| Fan | [Selected ARCTIC fan on Amazon][fan] · [Dimensions and fan curve][spec] |
-| Fan adapter | [Adapter, $6.45][adapter] |
-| Acrylic and plywood | [Lowe’s acrylic, $19.98][acrylic] · [Lowe’s plywood][wood] |
-| Cardboard and tape | [Moving box, $2.48][box] · [Packing tape, $5.28][tape] |
-| Straws | [Amazon 250-pack][amazon-straws] · [Gusto, $8.32][straws] · [Lowe’s bulk carton][bulk] |
-| Mesh, glue and fasteners | [Window screen][mesh] · [Wood glue][glue] · [M4 screws][bolts] |
-| Airspeed sensor and fan extension | [Modern Device, $21.95][sensor] · [Extension, $1.95][extension] |
-| Lift instrumentation | [Load cell, $15.95][cell] · [HX711, $4.95][amp] |
-| Acrylic cutting | [Acrylic scorer, $5.98][scorer] · [OPTIX cutting guide][cutting] |
-| Honeycomb proportions and screen pressure loss | [Wind-tunnel design reference, printed pages 7–8][honeycomb] |
