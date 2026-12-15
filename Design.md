@@ -16,31 +16,35 @@ I’m building an open-circuit wind tunnel to measure airspeed and visualize air
 
 ## Materials
 
-- 1 ARCTIC P12 Pro PST, 120 mm, 12 V (ACFAN00306A) - fan
-- 1 regulated 12 V DC, 1 A adapter with fan connector - fan power
-- 1 OPTIX acrylic sheet, 18 × 24 × 0.080 in - viewing windows
-- 1 plywood panel, 24 × 24 × ¼ in - base and fan mount
-- 1 small corrugated cardboard box - inlet sleeve, diffuser and spare lid
-- About 50 straight straws, 6 mm nominal diameter - flow straightener
-- 1 open mesh scrap, 100 × 100 mm - retainer for loose straws only
-- 1 roll of clear packing tape - seam seals
-- 1 small bottle of wood glue - plywood joints
-- 4 M4 × 40 mm screws, 4 M4 locknuts and 8 washers - fan mounting
-- 1 Modern Device Wind Sensor Rev. C - airspeed
-- 1 thin dowel or skewer - sensor holder
-- 1 four-wire PWM fan extension - fan control cable
-- Arduino Uno and USB data cable - data collection
-- Chromebook - data logging
-- B10K potentiometer - speed adjustment
-- I²C LCD - airspeed display
-- Breadboard, jumper leads and 0.1 in header strip - sensor connections
+| Materials | Use/Purpose|
+|---|---|
+| 1 ARCTIC P12 Pro PST, 120 mm, 12 V (ACFAN00306A) | Fan |
+| 1 regulated 12 V DC, 1 A adapter with fan connector | Fan power |
+| 1 OPTIX acrylic sheet, 18 × 24 × 0.080 in | Viewing windows |
+| 1 plywood panel, 24 × 24 × ¼ in | Base and fan mount |
+| 1 small corrugated cardboard box | Inlet sleeve, diffuser and spare lid |
+| About 50 straight straws, 6 mm nominal diameter | Flow straightener |
+| 1 open mesh scrap, 100 × 100 mm | Retainer for loose straws only |
+| 1 roll of clear packing tape | Seam seals |
+| 1 small bottle of wood glue | Plywood joints |
+| 4 M4 × 40 mm screws, 4 M4 locknuts and 8 washers | Fan mounting |
+| 1 Modern Device Wind Sensor Rev. C | Airspeed |
+| 1 thin dowel or skewer | Sensor holder |
+| 1 four-wire PWM fan extension | Fan control cable |
+| Arduino Uno and USB data cable | Data collection |
+| Chromebook | Data logging |
+| B10K potentiometer | Speed adjustment |
+| I²C LCD | Airspeed display |
+| Breadboard, jumper leads and 0.1 in header strip | Sensor connections |
 
 ### Later lift measurement
 
-- 1 TAL221 load cell, 100 g capacity - lift
-- 1 HX711 amplifier - load-cell readout
-- Lightweight model support, plywood bracket, M3 hardware and spacers - balance mount
-- Known small masses - calibration
+| Materials | Use/Purpose |
+|---|---|
+| 1 TAL221 load cell, 100 g capacity | Lift |
+| 1 HX711 amplifie| Load-cell readout |
+| Lightweight model support, plywood bracket, M3 hardware and spacers | Balance mount |
+| Known small masses | Calibration |
 
 ## Cut list
 
@@ -85,24 +89,3 @@ US prices below were checked on December 15, 2026, before shipping and tax.
 | Lift instrumentation | [Load cell, $15.95][cell] · [HX711, $4.95][amp] |
 | Acrylic cutting | [Acrylic scorer, $5.98][scorer] · [OPTIX cutting guide][cutting] |
 | Honeycomb proportions and screen pressure loss | [Wind-tunnel design reference, printed pages 7–8][honeycomb] |
-
-[fan]: https://www.amazon.com/dp/B0DJDBV48H
-[spec]: https://www.arctic.de/media/2c/de/c6/1750758983/Spec_Sheet_P12_Pro_PST_EN.pdf
-[adapter]: https://www.coolerguys.com/products/coolerguys-fan-power-supply-12v-1a-output-3pin-or-4pin-pwm-connector
-[acrylic]: https://www.lowes.com/pd/OPTIX-0-08-in-T-x-18-in-W-x-24-in-L-Clear-Sheet/3143523
-[wood]: https://www.lowes.com/pd/1-4-in-Birch-Plywood-Application-as-2-x-2/1000066171
-[box]: https://www.lowes.com/pd/Lowe-s-16-in-W-x-12-in-H-x-12-in-D-Classic-Small-Cardboard-Moving-Box-with-Handle-Holes/5015199531
-[straws]: https://gustoware.com/products/disposable-plastic-drinking-straws-7-75-high-clear
-[amazon-straws]: https://www.amazon.com/dp/B08TF4GW81
-[bulk]: https://www.lowes.com/pd/Boardwalk-Jumbo-Straws-7-75-in-Polypropylene-Clear-250-Pack-10-Packs-Carton/8897860
-[mesh]: https://www.lowes.com/pl/replacement-screens/fiberglass/standard/2867482404-4294964908-4294408147
-[tape]: https://www.lowes.com/pd/Duck-1-Pack-1-88-x-54-6-yd-Moving-tape/5016732389
-[glue]: https://www.lowes.com/pd/Titebond-Original-Wood-Glue-Yellow-Interior-Wood-Adhesive-Actual-Net-Contents-4-fl-oz/5014393585
-[bolts]: https://www.lowes.com/pd/Hillman-4mm-0-7-x-40mm-Phillips-Drive-Machine-Screws-6-Count/999994906
-[sensor]: https://moderndevice.com/products/wind-sensor
-[extension]: https://www.coolerguys.com/collections/pwm-cables/products/4pin-pwm-male-to-4pin-pwm-female-extension-cable-fc44pwm-12bks
-[scorer]: https://www.lowes.com/pd/PLASKOLITE-1-Blade-Utility-Knife/3140935
-[cell]: https://www.electronics123.com/shop/sen-14727-mini-load-cell-100g-straight-bar-tal221-9918
-[amp]: https://www.sparkfun.com/sparkfun-load-cell-amplifier-hx711.html
-[honeycomb]: https://ntrs.nasa.gov/api/citations/19890017495/downloads/19890017495.pdf
-[cutting]: https://plaskolite.com/docs/default-source/fab/fab004_opx_extruded.pdf
