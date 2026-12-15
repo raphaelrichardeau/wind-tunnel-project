@@ -73,6 +73,9 @@ All dimensions are in millimeters. The test section has an 80 × 80 clear openin
 7. Record the still-air reading, then take three readings at each grid point at one fan setting. Keep the probe orientation consistent and cover unused openings. Repeat the center reading at the end. Compare against a calibrated low-speed anemometer when available.
 8. Save the readings and plot the velocity map. Then secure a small model and use thread tufts to observe surface flow. For later lift tests, calibrate the balance with known masses and record fan-off and support-only readings.
 
+For explication on how to use a Load cell with Arduino: 
+- https://www.bing.com/videos/riverview/relatedvideo?q=how+to+use+a+load+cell+weight+sensor&mid=3F1F6DA564DD20D515613F1F6DA564DD20D51561&churl=https%3a%2f%2fwww.youtube.com%2fchannel%2fUCNLbDs7ym7qMybMJVCOgZmw&FORM=VIRE 
+
 ## Supplier and design references
 
 US prices below were checked on December 15, 2026, before shipping and tax.
