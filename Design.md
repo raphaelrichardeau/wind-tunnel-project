@@ -79,5 +79,7 @@ All dimensions are in millimeters. The test section has an 80 × 80 clear openin
 Honeycomb proportions and screen pressure loss, printed pages 7–8:
 - https://sti-public.s3.us-gov-west-1.amazonaws.com/19890017495/19890017495.pdf?AWSAccessKeyId=AKIASEVSKC455OUWOA4Z&Expires=1797362602&Signature=Fcv0rlIF9oZkDkDv5LhnrCwns8k%3D
 
+(The straw length follows the 6–8 cell-diameter guideline for wind-tunnel honeycombs. At a 5–6 mm bore, a 40 mm cut gives a length-to-diameter ratio of 6.7–8. The walls reduce sideways air motion)
+
 For details on how to use a Load cell with Arduino: 
 - https://www.bing.com/videos/riverview/relatedvideo?q=how+to+use+a+load+cell+weight+sensor&mid=3F1F6DA564DD20D515613F1F6DA564DD20D51561&churl=https%3a%2f%2fwww.youtube.com%2fchannel%2fUCNLbDs7ym7qMybMJVCOgZmw&FORM=VIRE 
